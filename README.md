@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/header.svg" alt="Arkeo Mainnet, установка ноды и валидатора" width="100%">
+  <a href="https://github.com/Malinp788"><img src="assets/header.svg" alt="Arkeo Mainnet, установка ноды и валидатора" width="100%"></a>
 </p>
 
 # Установка ноды и валидатора Arkeo Mainnet
