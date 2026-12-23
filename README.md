@@ -210,8 +210,8 @@ arkeod keys show wallet --bech-val-operator  # Адрес валидатора
     "key": "ТВОЙ_ПАБЛИК_КЛЮЧ"
   },
   "amount": "1000000uarkeo",
-  "moniker": "ТВОЙ_ПАБЛИК_КЛЮЧ",
-  "identity": "C64D00CCA8D76907",
+  "moniker": "ТВОЙ_МОНИКЕР",
+  "identity": "ТВОЙ_KEYBASE_ID",
   "website": "ТВОЙ_САЙТ",
   "security": "",
   "details": "КРАТКОЕ_ОПИСАНИЕ",
